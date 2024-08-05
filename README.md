@@ -5,7 +5,7 @@ StudentID
 Course Code
 
 ## Exercises, 164p
-Use :white_large_square: if exercise is not done
+Use :white_large_square: if exercise is not done<br/>
 Use :white_check_mark: if exercise is done, finished
 
 ### Exercises 01, 0/16p
