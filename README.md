@@ -9,12 +9,12 @@ Use &#x2610; if exercise is not done
 Use &#x2611; if exercise is done, finished
 
 ### Exercises 01, 0/16p
-&#x2610; Exercise 01, 0/2p, comment
-&#x2610; Exercise 02, 0/2p, comment
-&#x2610; Exercise 03, 0/2p, comment
-&#x2610; Exercise 04, 0/2p, comment
-&#x2610; Exercise 05, 0/2p, comment
-&#x2610; Exercise 06, 0/4p, comment
+&#x2611; Exercise 01, 0/2p, comment<br/>
+&#x2610; Exercise 02, 0/2p, comment<br/>
+&#x2610; Exercise 03, 0/2p, comment<br/>
+&#x2610; Exercise 04, 0/2p, comment<br/>
+&#x2610; Exercise 05, 0/2p, comment<br/>
+&#x2610; Exercise 06, 0/4p, comment<br/>
 &#x2610; Exercise 07, 0/4p, comment
 
 ### Exercises 02
