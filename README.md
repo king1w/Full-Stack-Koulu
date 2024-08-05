@@ -9,8 +9,8 @@ Use &#x2610; if exercise is not done
 Use &#x2611; if exercise is done, finished
 
 ### Exercises 01, 0/16p
-:Nope: Exercise 01, 0/2p, comment<br/>
-:Yep: Exercise 02, 0/2p, comment<br/>
+:white_large_square Exercise 01, 0/2p, comment<br/>
+:white_check_mark Exercise 02, 0/2p, comment<br/>
 &#x2610; Exercise 03, 0/2p, comment<br/>
 &#x2610; Exercise 04, 0/2p, comment<br/>
 &#x2610; Exercise 05, 0/2p, comment<br/>
