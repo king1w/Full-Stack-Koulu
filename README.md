@@ -8,8 +8,7 @@ Exercises done 0/164p = 0%
 ## Exercises, total 164p
 The student keeps a record of the exercise tasks he/she has completed in text form with this readme.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
 
-Student need to update the diary of exercises all the time when course is running. Exercise solutions should be easy to check. Use already made directories. Update exercises points and write a comments if exercise is partially completed.
-
+Student need to update the diary of exercises all the time when course is running. Exercise solutions should be easy to check. Save exercises files to already made directories. 
 
 Use :white_check_mark: if exercise is done, finished  
 Use :white_large_square: if exercise is not done
