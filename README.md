@@ -6,8 +6,8 @@ Course Code
 Exercises done 0/164p = 0%  
 
 ## Exercises, total 164p
-Use :white_check_mark: if exercise is done, finished
-Use :white_large_square: if exercise is not done  
+Use :white_check_mark: if exercise is done, finished  
+Use :white_large_square: if exercise is not done
 
 ### Exercises 01, 0/16p
 :white_large_square: Exercise 01, 0/2p, comment  
