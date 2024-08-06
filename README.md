@@ -10,7 +10,7 @@ The student keeps a record of the exercise tasks he/she has completed in text fo
 
 Student need to update the diary of exercises all the time when course is running. Exercise solutions should be easy to check. Save exercises files to already made directories. 
 
-Use :white_check_mark: if exercise is done, finished  
+Use :white_check_mark: if exercise is finished or partially completed (remember add comments)  
 Use :white_large_square: if exercise is not done
 
 ### Exercises 01, 0/16p
