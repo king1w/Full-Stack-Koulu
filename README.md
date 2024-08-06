@@ -1,11 +1,11 @@
 # TTC2080 Full Stack Programming
 ## Full Stack exercises repository
-Lastname Firstname
-StudentID
-Course Code
+Lastname Firstname 
+StudentID  
+Course Code  
 
 ## Exercises, 164p
-Use :white_large_square: if exercise is not done<br/>
+Use :white_large_square: if exercise is not done  
 Use :white_check_mark: if exercise is done, finished
 
 ### Exercises 01, 0/16p
