@@ -9,8 +9,8 @@ Lastname Firstname
 StudentID  
 TTC2080-XXXX  
 
-Exercises points: xxx
-Total points of exercises: 164
+Exercises points: xxx  
+Total points of exercises: 164  
 xxx/164 = > xx,xx %
 
 ## Exercises, total 164p
