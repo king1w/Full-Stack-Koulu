@@ -1,6 +1,6 @@
 # TTC2080 Full Stack Programming
 ## Repository
-This is Full Stack Programming exercises repository template. Student need to fork this first to his/her own account. Use *private* visibility level, so your exercises solutions are not visible to other students. Remember manage members and invite teacher (Pasi Manninen) as a reporter role, so teacher can valuate your work.
+This is Full Stack Programming exercises repository template. Student need to fork this first to his/her own account. Use **private** visibility level, so your exercises solutions are not visible to other students. Remember **manage members** and invite teacher (Pasi Manninen) as a **reporter** role, so teacher can valuate your work.
 
 ## Student
 Lastname Firstname 
