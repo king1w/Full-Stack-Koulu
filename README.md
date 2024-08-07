@@ -1,13 +1,15 @@
 # TTC2080 Full Stack Programming
 ## Repository
-This is Full Stack Programming exercises repository template. Student need to fork this first to his/her own account. Use **private** visibility level, so your exercises solutions are not visible to other students. Remember **manage members** and invite teacher (Pasi Manninen) as a **reporter** role, so teacher can valuate your work.
+This is Full Stack Programming exercises repository template. Student need to fork this first to his/her own account. Use **private** visibility level, so your exercises solutions are not visible to other students. Remember **manage members** and invite teacher (Pasi Manninen) as a **reporter** role, so teacher can evaluate your work. 
 
 ## Student
+Update your own information below.
+
 Lastname Firstname 
 StudentID  
 TTC2080-XXXX  
 
-Exercises done 0/164p = 0%
+Exercises done 0/164p = 0% (remember update this)
 
 ## Exercises, total 164p
 The student keeps a record of the exercise tasks he/she has completed in this readme.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
