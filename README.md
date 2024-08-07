@@ -9,7 +9,9 @@ Lastname Firstname
 StudentID  
 TTC2080-XXXX  
 
-Exercises done 0/164p = 0% (remember update this)
+Exercises points: xxx
+Total points of exercises: 164
+xxx/164 = > xx,xx %
 
 ## Exercises, total 164p
 The student keeps a record of the exercise tasks he/she has completed in this readme.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
