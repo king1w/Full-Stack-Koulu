@@ -12,10 +12,10 @@ TTC2080-XXXX
 Updated: xx.xx.2024  
 
 Exercises points: xxx  
-Total points of exercises: 164  
+Total points of exercises: 165  
 xxx/164 = > xx,xx %
 
-## Exercises, total 164p
+## Exercises, total 165p
 The student keeps a record of the exercise tasks he/she has completed in this readme.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
 
 Student need to update the diary of exercises all the time when course is running. Exercise solutions should be easily to check. Save exercises files (source codes and needed screenshots) to already made exercise directories. 
@@ -71,4 +71,7 @@ Use :white_large_square: if exercise is not done
 :white_large_square: Exercise 01, 0/10p, comment  
 :white_large_square: Exercise 02, 0/10p, comment  
 :white_large_square: Exercise 03, 0/5p, comment
+
+### Course feedback 0/1p (mandatory)
+:white_large_square: Feedback, 0/1p, give your course feedback in Peppi  
 
