@@ -16,7 +16,7 @@ Total points of exercises: 165
 xxx/165 = > xx,xx %
 
 ## Exercises, total 165p
-The student keeps a record of the exercise tasks he/she has completed in this readme.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
+The student keeps a record of the exercise tasks he/she has completed in this README.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
 
 Student need to update the diary of exercises all the time when course is running. Exercise solutions should be easily to check. Save exercises files (source codes and needed screenshots) to already made exercise directories. 
 
