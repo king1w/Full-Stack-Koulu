@@ -5,15 +5,15 @@ This is Full Stack Programming exercises repository template. Student need to fo
 ## Student
 Update your own information below.
 
-Lastname Firstname 
-StudentID  
-TTC2080-XXXX  
+Koskimäki Jere
+AB6855  
+TTC2080-3032
 
-Updated: xx.xx.2024  
+Updated: 27.8.2024  
 
-Exercises points: xxx  
+Exercises points:   
 Total points of exercises: 165  
-xxx/165 = > xx,xx %
+0/165 = >  0%
 
 ## Exercises, total 165p
 The student keeps a record of the exercise tasks he/she has completed in this README.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
