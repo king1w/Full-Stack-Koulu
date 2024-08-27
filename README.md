@@ -23,14 +23,13 @@ Student need to update the diary of exercises all the time when course is runnin
 Use :white_check_mark: if exercise is finished or partially completed (remember add comments)  
 Use :white_large_square: if exercise is not done
 
-### Exercises 01, 0/16p
-:white_large_square: Exercise 01, 0/2p, comment  
+### Exercises 01, 2/16p
+:white_check_mark: Exercise 01, 0/2p, comment  
 :white_large_square: Exercise 02, 0/2p, comment  
 :white_large_square: Exercise 03, 0/2p, comment  
-:white_large_square: Exercise 04, 0/2p, comment  
-:white_large_square: Exercise 05, 0/2p, comment  
-:white_large_square: Exercise 06, 0/4p, comment  
-:white_large_square: Exercise 07, 0/4p, comment
+:white_large_square: Exercise 04, 0/2p, comment   
+:white_large_square: Exercise 05, 0/4p, comment  
+:white_large_square: Exercise 06, 0/4p, comment
 
 ### Exercises 02, 0/26p
 :white_large_square: Exercise 01, 0/4p, comment  
