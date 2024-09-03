@@ -3,30 +3,30 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Exercise03</title>
+    <title>Löydä suurin luku</title>
   </head>
   <body>
-    <h1>Nimi tulostin</h1>
+    <h1>Suurin luku</h1>
+    <p>Syötä kolme lukua:</p>
+    
+    <input type="number" id="luku1"  />
+    <input type="number" id="luku2"  />
+    <input type="number" id="luku3"  />
+    <button onclick="Suuri()">Näytä suurin luku</button>
 
-    <form id="f">
-     Etunimi<br>
-     <input type="text" id="etunimi"><br>
-     Sukunimi<br>
-     <input type="text" id="sukunimi"><br><br>
-     <button type="button" onclick="tulostanimi(f.etunimi.value, f.sukunimi.value)">
-     Tulosta nimi
-     </button>
-    </form>
-   
-    <div id="results"></div>
-   
-     <script>   
-   
-     function tulostanimi(a, b) {  
-      var div = document.getElementById("results"); 
-      div.innerHTML = "<h3>" + a + " " + b + "</h3>";
-     } 
-   
-     </script>
+    <p id="tulos"></p>
+
+    <script>
+      function Suuri() {
+        let luku1 = parseFloat(document.getElementById("luku1").value);
+        let luku2 = parseFloat(document.getElementById("luku2").value);
+        let luku3 = parseFloat(document.getElementById("luku3").value);
+
+        let suurin = Math.max(luku1, luku2, luku3);
+
+        document.getElementById("tulos").textContent = "Suurin luku on: " + suurin;
+      }
+    </script>
   </body>
 </html>
+
