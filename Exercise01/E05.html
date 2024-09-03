@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Find Odd Numbers</title>
+  </head>
+  <body>
+    <script>
+      function parittomat(numerot) {
+        console.log("numerot:", numerot);
+
+        const parittomat = numerot.filter(function (numero) {
+          return numero % 2 !== 0;
+        });
+        console.log("Parittomat:", parittomat);
+      }
+      const numerot = [1, 2, 3, 4, 5, 6];
+      parittomat(numerot);
+    </script>
+  </body>
+</html>
+
