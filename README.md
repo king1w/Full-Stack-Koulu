@@ -13,7 +13,7 @@ Updated: 3.9.2024
 
 Exercises points:   
 Total points of exercises: 165  
-12/165 = >  7.2%
+14/165 = >  8.2%
 
 ## Exercises, total 165p
 The student keeps a record of the exercise tasks he/she has completed in this README.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
@@ -28,7 +28,7 @@ Use :white_large_square: if exercise is not done
 :white_check_mark: Exercise 02, 2/2p, comment  
 :white_check_mark: Exercise 03, 2/2p, comment  
 :white_large_square: Exercise 04, 2/2p, comment   
-:white_large_square: Exercise 05, 0/4p, comment  
+:white_large_square: Exercise 05, 2/4p, comment  
 :white_large_square: Exercise 06, 0/4p, comment
 
 ### Exercises 02, 0/26p
