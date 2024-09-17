@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talot</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+
+        #houses {
+            width: 600px;
+            height: 800px;
+            float: left;
+            overflow-y: auto;
+            margin: 10px;
+        }
+
+        .houseContainer {
+            display: block;
+            border: 1px solid gray;
+            width: 570px;
+            height: 165px;
+            font-size: 12px;
+            margin: 2px;
+            padding: 2px;
+        }
+
+        .houseImage {
+            width: 225px;
+            height: 160px;
+            float: left;
+            margin: 2px;
+        }
+
+        p.header {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        p.text {
+            font-style: italic;
+            font-size: 12px;
+        }
+
+        p.price, p.size {
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="houses">
+    <!-- Real estate listings will be rendered here -->
+</div>
+
+<script>
+    // Function to fetch JSON data using Fetch API
+    async function fetchHouses() {
+        try {
+            const response = await fetch('talotiedot.json');
+            if (!response.ok) {
+                throw new Error('Network response was not ok');
+            }
+            const houses = await response.json();
+            return houses;
+        } catch (error) {
+            console.error('Error fetching the JSON file:', error);
+        }
+    }
+
+    // Function to render the real estate listings
+    async function renderHouses() {
+        let houses = await fetchHouses();
+        if (!houses) return;
+
+        // Check if the JSON data is loaded correctly
+        console.log(houses);
+
+        // Find the empty #houses div
+        let housediv = document.getElementById("houses");
+
+        // Loop through the JSON data
+        houses.forEach(house => {
+            // Create a new house container  
+            let housecontainer = document.createElement('div');
+            housecontainer.className = 'houseContainer';
+
+            // Create an image element for the house
+            let image = document.createElement('img');
+            image.src = house.image;
+            image.className = 'houseImage';
+
+            // Create a p element for the house address (header)
+            let header = document.createElement('p');
+            header.className = 'header';
+            header.innerHTML = house.address;
+
+            // Create a p element for the house price
+            let price = document.createElement('p');
+            price.className = 'price';
+            let numberstr = new Intl.NumberFormat('fi-FI').format(house.price);
+            price.innerHTML = `Price: €${numberstr}`;
+
+            // Create a p element for the house size
+            let size = document.createElement('p');
+            size.className = 'size';
+            size.innerHTML = `Size: ${house.size} m²`;
+
+            // Create a p element for the house description text
+            let description = document.createElement('p');
+            description.className = 'text';
+            description.innerHTML = house.text;
+
+            // Append the created elements to the house container
+            housecontainer.appendChild(image);
+            housecontainer.appendChild(header);
+            housecontainer.appendChild(price);
+            housecontainer.appendChild(size);
+            housecontainer.appendChild(description);
+
+            // Append the house container to the #houses div
+            housediv.appendChild(housecontainer);
+        });
+    }
+
+    // Call the function to render houses after the DOM has loaded
+    document.addEventListener('DOMContentLoaded', renderHouses);
+</script>
+
+</body>
+</html>
