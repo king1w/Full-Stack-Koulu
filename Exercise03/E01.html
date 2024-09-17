@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuvia</title>
+    <style>
+        /* Styling the container */
+        .container {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        /* Styling the image display */
+        img {
+            max-width: 400px;
+            height: auto;
+            display: none;
+            margin-top: 20px;
+        }
+
+        /* Default visible image */
+        img.active {
+            display: block;
+        }
+
+        /* Styling clickable text */
+        .image-links {
+            margin-top: 20px;
+        }
+
+        .image-links span {
+            cursor: pointer;
+            margin: 0 10px;
+            color: blue;
+            text-decoration: underline;
+        }
+
+        .image-links span:hover {
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+<h1>Jeren autot</h1>
+<div class="container">
+    <div class="image-links">
+        <span onclick="showImage('image1')">IMAGE-1</span>
+        <span onclick="showImage('image2')">IMAGE-2</span>
+        <span onclick="showImage('image3')">IMAGE-3</span>
+    </div>
+    <img id="image1" src="volvo.jpg" class="active" alt="volvo">
+    <img id="image2" src="mersu.jpg" alt="mersu">
+    <img id="image3" src="skoda.jpg" alt="Skoda">
+</div>
+
+<script>
+    // JavaScript to switch between images
+    function showImage(imageId) {
+        // Hide all images
+        var images = document.querySelectorAll('img');
+        images.forEach(function(image) {
+            image.classList.remove('active');
+        });
+
+        // Show the selected image
+        document.getElementById(imageId).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
