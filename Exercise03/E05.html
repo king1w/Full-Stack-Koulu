@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arvosanat</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: auto;
+            border: 1px solid black;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .test-inputs {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 20px;
+        }
+
+        .test-box {
+            text-align: center;
+        }
+
+        .test-label {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #5eb7ff;
+            color: black;
+            font-weight: bold;
+            margin-bottom: 10px;
+            border: 1px solid black;
+        }
+
+        input {
+            padding: 10px;
+            width: 50px;
+            font-size: 16px;
+            text-align: center;
+            border: 1px solid black;
+        }
+
+        .result {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="test-inputs">
+        <div class="test-box">
+            <div class="test-label">T1</div>
+            <input type="number" id="test1" min="0" max="6" value="4" onblur="calculate()">
+        </div>
+        <div class="test-box">
+            <div class="test-label">T2</div>
+            <input type="number" id="test2" min="0" max="6" value="4" onblur="calculate()">
+        </div>
+        <div class="test-box">
+            <div class="test-label">T3</div>
+            <input type="number" id="test3" min="0" max="6" value="4" onblur="calculate()">
+        </div>
+        <div class="test-box">
+            <div class="test-label">T4</div>
+            <input type="number" id="test4" min="0" max="6" value="4" onblur="calculate()">
+        </div>
+    </div>
+    <div class="result" id="totalPoints">Points (sum): 16</div>
+    <div class="result" id="grade">Grade: 2</div>
+</div>
+
+<script>
+    function calculate() {
+        let test1 = parseInt(document.getElementById('test1').value) || 0;
+        let test2 = parseInt(document.getElementById('test2').value) || 0;
+        let test3 = parseInt(document.getElementById('test3').value) || 0;
+        let test4 = parseInt(document.getElementById('test4').value) || 0;
+
+        let totalPoints = test1 + test2 + test3 + test4;
+        let grade = 0;
+
+        if (totalPoints >= 22 && totalPoints <= 24) {
+            grade = 5;
+        } else if (totalPoints >= 20 && totalPoints <= 21) {
+            grade = 4;
+        } else if (totalPoints >= 18 && totalPoints <= 19) {
+            grade = 3;
+        } else if (totalPoints >= 16 && totalPoints <= 17) {
+            grade = 2;
+        } else if (totalPoints >= 13 && totalPoints <= 15) {
+            grade = 1;
+        } else {
+            grade = 0;
+        }
+
+        document.getElementById('totalPoints').textContent = `Points (sum): ${totalPoints}`;
+        document.getElementById('grade').textContent = `Grade: ${grade}`;
+    }
+
+</script>
+<button style="display: block; margin: 20px auto;" onclick="calculate()">laske</button>;
+</body>
+</html>
