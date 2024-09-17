@@ -9,11 +9,11 @@ Koskimäki Jere
 AB6855  
 TTC2080-3032
 
-Updated: 3.9.2024  
+Updated: 17.9.2024  
 
 Exercises points:   
 Total points of exercises: 165  
-14/165 = >  8.2%
+44/165 = >  26.7%
 
 ## Exercises, total 165p
 The student keeps a record of the exercise tasks he/she has completed in this README.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
@@ -23,15 +23,15 @@ Student need to update the diary of exercises all the time when course is runnin
 Use :white_check_mark: if exercise is finished or partially completed (remember add comments)  
 Use :white_large_square: if exercise is not done
 
-### Exercises 01, 4/16p
+### Exercises 01, 16/16p
 :white_check_mark: Exercise 01, 2/2p, comment  
 :white_check_mark: Exercise 02, 2/2p, comment  
 :white_check_mark: Exercise 03, 2/2p, comment  
 :white_large_square: Exercise 04, 2/2p, comment   
-:white_large_square: Exercise 05, 2/4p, comment  
-:white_large_square: Exercise 06, 0/4p, comment
+:white_large_square: Exercise 05, 4/4p, comment  
+:white_large_square: Exercise 06, 4/4p, comment
 
-### Exercises 02, 0/26p
+### Exercises 02, 4/26p
 :white_check_mark: Exercise 01, 4/4p, comment  
 :white_large_square: Exercise 02, 0/4p, comment  
 :white_large_square: Exercise 03, 0/4p, comment  
@@ -39,15 +39,15 @@ Use :white_large_square: if exercise is not done
 :white_large_square: Exercise 05, 0/4p, comment  
 :white_large_square: Exercise 06, 0/6p, comment
 
-### Exercises 03, 0/24p
-:white_large_square: Exercise 01, 0/4p, comment  
-:white_large_square: Exercise 02, 0/4p, comment  
-:white_large_square: Exercise 03, 0/4p, comment  
-:white_large_square: Exercise 04, 0/6p, comment  
+### Exercises 03, 18/24p
+:white_large_square: Exercise 01, 4/4p, comment  
+:white_large_square: Exercise 02, 4/4p, comment  
+:white_large_square: Exercise 03, 4/4p, comment  
+:white_large_square: Exercise 04, 6/6p, Käytetty tekoälyä tarkastamaan erroreita    
 :white_large_square: Exercise 05, 0/6p, comment
 
-### Exercises 04, 0/22p
-:white_large_square: Exercise 01, 0/6p, comment  
+### Exercises 04, 6/22p
+:white_large_square: Exercise 01, 6/6p, Käytetty tekoälyä tarkastamaan erroreita  
 :white_large_square: Exercise 02, 0/6p, comment  
 :white_large_square: Exercise 03, 0/10p, comment
 

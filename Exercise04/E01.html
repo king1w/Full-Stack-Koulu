@@ -102,7 +102,7 @@
             let price = document.createElement('p');
             price.className = 'hinta';
             let numberstr = new Intl.NumberFormat('fi-FI').format(house.price);
-            price.innerHTML = `hinta: €${numberstr}`;
+            price.innerHTML = `hinta: ${numberstr}€`;
 
             // Create a p element for the house size
             let size = document.createElement('p');
