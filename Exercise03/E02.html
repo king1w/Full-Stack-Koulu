@@ -1,54 +1,53 @@
 <!DOCTYPE html>
 <html>
-<head>
-  <title>Print Handicaps</title>
-  <script>
-    let hcpdata = [
-      { "name": "Ari", "hcp": 54 },
-      { "name": "Pasi", "hcp": 5 },
-      { "name": "Seppo", "hcp": 20 }
-    ];
+  <head>
+    <title>Print Handicaps</title>
+    <script>
+      let hcpdata = [
+        { name: "Ari", hcp: 54 },
+        { name: "Pasi", hcp: 5 },
+        { name: "Seppo", hcp: 20 },
+      ];
 
-    function showHandicaps() {
-      let hcplist = document.getElementById('hcplist');
-      hcplist.innerHTML = '';
-      hcpdata.forEach(function(player) {
-        let listItem = document.createElement('li');
-        listItem.textContent = `${player.name}: Handicap ${player.hcp}`;
-        hcplist.appendChild(listItem);
-      });
-    }
-  </script>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 20px;
-    }
+      function showHandicaps() {
+        let hcplist = document.getElementById("hcplist");
+        hcplist.innerHTML = "";
+        hcpdata.forEach(function (player) {
+          let listItem = document.createElement("li");
+          listItem.textContent = `${player.name}: Handicap ${player.hcp}`;
+          hcplist.appendChild(listItem);
+        });
+      }
+    </script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
 
-    button {
-      padding: 5px;
-      font-size: 10px;
-      cursor: pointer;
-      margin-bottom: 5px;
-    }
+      button {
+        padding: 5px;
+        font-size: 10px;
+        cursor: pointer;
+        margin-bottom: 5px;
+      }
 
-    ul {
-      list-style-type: none;
-      padding-left: 0;
-    }
+      ul {
+        list-style-type: none;
+        padding-left: 0;
+      }
 
-    li {
-      background-color: #f0f0f0;
-      margin-bottom: 5px;
-      padding: 5px;
-      border-radius: 5px;
-    }
-  </style>
-</head>
-<body>
-  <button onclick="showHandicaps()">Show Handicaps</button>
+      li {
+        background-color: #f0f0f0;
+        margin-bottom: 5px;
+        padding: 5px;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <button onclick="showHandicaps()">Show Handicaps</button>
 
-  <ul id="hcplist"></ul>
-</body>
+    <ul id="hcplist"></ul>
+  </body>
 </html>
-

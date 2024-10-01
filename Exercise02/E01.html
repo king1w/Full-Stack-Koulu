@@ -1,33 +1,29 @@
 <!DOCTYPE html>
 <html>
- <head>
-  <title>Laskin</title>
- </head>
+  <head>
+    <title>Laskin</title>
+  </head>
 
- <body>
-  <h1>Laske luvut yhteen</h1>
+  <body>
+    <h1>Laske luvut yhteen</h1>
 
- <form id="f">
-  <input type="number" id="n1"><br><br>
-  <input type="number" id="n2"><br><br>
-  <button type="button" onclick= "displaySum()">
-  Laske luvut yhteen
-  </button>
- </form>
+    <form id="f">
+      <input type="number" id="n1" /><br /><br />
+      <input type="number" id="n2" /><br /><br />
+      <button type="button" onclick="displaySum()">Laske luvut yhteen</button>
+    </form>
 
- <div id="result"></div>
-  <script>   
-    function displaySum() {
+    <div id="result"></div>
+    <script>
+      function displaySum() {
         let n1 = parseInt(document.getElementById("n1").value);
         let n2 = parseInt(document.getElementById("n2").value);
         let sum = CalculateSum(n1, n2);
         document.getElementById("result").innerHTML = `Summa on  ${sum}`;
-    }
-    function CalculateSum(a, b) {  
-        return a+b
-    } 
-
-  </script>
-
- </body>
+      }
+      function CalculateSum(a, b) {
+        return a + b;
+      }
+    </script>
+  </body>
 </html>

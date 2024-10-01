@@ -8,10 +8,10 @@
   <body>
     <h1>Suurin luku</h1>
     <p>Syötä kolme lukua:</p>
-    
-    <input type="number" id="luku1"  />
-    <input type="number" id="luku2"  />
-    <input type="number" id="luku3"  />
+
+    <input type="number" id="luku1" />
+    <input type="number" id="luku2" />
+    <input type="number" id="luku3" />
     <button onclick="Suuri()">Näytä suurin luku</button>
 
     <p id="tulos"></p>
@@ -24,9 +24,9 @@
 
         let suurin = Math.max(luku1, luku2, luku3);
 
-        document.getElementById("tulos").textContent = "Suurin luku on: " + suurin;
+        document.getElementById("tulos").textContent =
+          "Suurin luku on: " + suurin;
       }
     </script>
   </body>
 </html>
-

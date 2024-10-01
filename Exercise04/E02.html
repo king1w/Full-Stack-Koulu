@@ -1,85 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Talot</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 50px;
-        }
+      body {
+        font-family: Arial, sans-serif;
+        margin: 50px;
+      }
 
-        #houses {
-            width: 600px;
-            height: auto;
-            float: left;
-            overflow-y: auto;
-            margin: 10px;
-        }
+      #houses {
+        width: 600px;
+        height: auto;
+        float: left;
+        overflow-y: auto;
+        margin: 10px;
+      }
 
-        .houseContainer {
-            display: block;
-            border: 1px solid gray;
-            width: auto;
-            height: auto;
-            font-size: 12px;
-            margin: 2px;
-            padding: 2px;
-        }
+      .houseContainer {
+        display: block;
+        border: 1px solid gray;
+        width: auto;
+        height: auto;
+        font-size: 12px;
+        margin: 2px;
+        padding: 2px;
+      }
 
-        .houseImage {
-            width: 225px;
-            height: 160px;
-            float: left;
-            margin: 2px;
-        }
+      .houseImage {
+        width: 225px;
+        height: 160px;
+        float: left;
+        margin: 2px;
+      }
 
-        p.header {
-            font-size: 14px;
-            font-weight: bold;
-        }
+      p.header {
+        font-size: 14px;
+        font-weight: bold;
+      }
 
-        p.text {
-            font-style: italic;
-            font-size: 12px;
-        }
+      p.text {
+        font-style: italic;
+        font-size: 12px;
+      }
 
-        p.price, p.size {
-            margin-top: 5px;
-        }
+      p.price,
+      p.size {
+        margin-top: 5px;
+      }
     </style>
-</head>
-<body>
-<div id="filters">
-    <input type="checkbox" id="under190" name="filter" value="under190">
-    <label for="under190">Under 190 m²</label>
-    <input type="checkbox" id="over190" name="filter" value="over190">
-    <label for="over190">Over 190 m²</label>
-</div>
-    
+  </head>
+  <body>
+    <div id="filters">
+      <input type="checkbox" id="under190" name="filter" value="under190" />
+      <label for="under190">Under 190 m²</label>
+      <input type="checkbox" id="over190" name="filter" value="over190" />
+      <label for="over190">Over 190 m²</label>
+    </div>
 
-<div id="houses">
-    <!-- Real estate listings will be rendered here -->
-</div>
+    <div id="houses">
+      <!-- Real estate listings will be rendered here -->
+    </div>
 
-<script>
-    // Function to fetch JSON data using Fetch API
-    async function fetchHouses() {
+    <script>
+      // Function to fetch JSON data using Fetch API
+      async function fetchHouses() {
         try {
-            const response = await fetch('talotiedot.json');
-            if (!response.ok) {
-                throw new Error('Network response was not ok');
-            }
-            const houses = await response.json();
-            return houses;
+          const response = await fetch("talotiedot.json");
+          if (!response.ok) {
+            throw new Error("Network response was not ok");
+          }
+          const houses = await response.json();
+          return houses;
         } catch (error) {
-            console.error('Error fetching the JSON file:', error);
+          console.error("Error fetching the JSON file:", error);
         }
-    }
+      }
 
-    // Function to render the real estate listings
-    async function renderHouses() {
+      // Function to render the real estate listings
+      async function renderHouses() {
         let houses = await fetchHouses();
         if (!houses) return;
 
@@ -90,78 +90,78 @@
         let housediv = document.getElementById("houses");
 
         // Loop through the JSON data
-        houses.forEach(house => {
-            // Create a new house container  
-            let housecontainer = document.createElement('div');
-            housecontainer.className = 'houseContainer';
+        houses.forEach((house) => {
+          // Create a new house container
+          let housecontainer = document.createElement("div");
+          housecontainer.className = "houseContainer";
 
-            // Create an image element for the house
-            let image = document.createElement('img');
-            image.src = house.image;
-            image.className = 'houseImage';
+          // Create an image element for the house
+          let image = document.createElement("img");
+          image.src = house.image;
+          image.className = "houseImage";
 
-            // Create a p element for the house address (header)
-            let header = document.createElement('p');
-            header.className = 'header';
-            header.innerHTML = house.address;
+          // Create a p element for the house address (header)
+          let header = document.createElement("p");
+          header.className = "header";
+          header.innerHTML = house.address;
 
-            // Create a p element for the house price
-            let price = document.createElement('p');
-            price.className = 'hinta';
-            let numberstr = new Intl.NumberFormat('fi-FI').format(house.price);
-            price.innerHTML = `hinta: ${numberstr}€`;
+          // Create a p element for the house price
+          let price = document.createElement("p");
+          price.className = "hinta";
+          let numberstr = new Intl.NumberFormat("fi-FI").format(house.price);
+          price.innerHTML = `hinta: ${numberstr}€`;
 
-            // Create a p element for the house size
-            let size = document.createElement('p');
-            size.className = 'size';
-            size.innerHTML = `Size: ${house.size} m²`;
+          // Create a p element for the house size
+          let size = document.createElement("p");
+          size.className = "size";
+          size.innerHTML = `Size: ${house.size} m²`;
 
-            // Create a p element for the house description text
-            let description = document.createElement('p');
-            description.className = 'text';
-            description.innerHTML = house.text;
+          // Create a p element for the house description text
+          let description = document.createElement("p");
+          description.className = "text";
+          description.innerHTML = house.text;
 
-            // Append the created elements to the house container
-            housecontainer.appendChild(image);
-            housecontainer.appendChild(header);
-            housecontainer.appendChild(price);
-            housecontainer.appendChild(size);
-            housecontainer.appendChild(description);
+          // Append the created elements to the house container
+          housecontainer.appendChild(image);
+          housecontainer.appendChild(header);
+          housecontainer.appendChild(price);
+          housecontainer.appendChild(size);
+          housecontainer.appendChild(description);
 
-            // Append the house container to the #houses div
-            housediv.appendChild(housecontainer);
+          // Append the house container to the #houses div
+          housediv.appendChild(housecontainer);
         });
-    }
+      }
 
-    // Call the function to render houses after the DOM has loaded
-    document.addEventListener('DOMContentLoaded', renderHouses);
+      // Call the function to render houses after the DOM has loaded
+      document.addEventListener("DOMContentLoaded", renderHouses);
 
+      function filterHouses() {
+        const under190 = document.getElementById("under190").checked;
+        const over190 = document.getElementById("over190").checked;
 
-    function filterHouses() {
-        const under190 = document.getElementById('under190').checked;
-        const over190 = document.getElementById('over190').checked;
-
-        const filteredHouses = houses.filter(house => {
-            if (under190 && house.size < 190) return true;
-            if (over190 && house.size >= 190) return true;
-            if (!under190 && !over190) return true;
-            return false;
+        const filteredHouses = houses.filter((house) => {
+          if (under190 && house.size < 190) return true;
+          if (over190 && house.size >= 190) return true;
+          if (!under190 && !over190) return true;
+          return false;
         });
 
         renderHouses(filteredHouses);
-    }
+      }
 
-    document.addEventListener('DOMContentLoaded', async () => {
+      document.addEventListener("DOMContentLoaded", async () => {
         await fetchHouses();
         renderHouses(houses);
 
         // Add event listeners to checkboxes
-        document.getElementById('under190').addEventListener('change', filterHouses);
-        document.getElementById('over190').addEventListener('change', filterHouses);
-    });
-</script>
-
-</body>
+        document
+          .getElementById("under190")
+          .addEventListener("change", filterHouses);
+        document
+          .getElementById("over190")
+          .addEventListener("change", filterHouses);
+      });
+    </script>
+  </body>
 </html>
-
-
