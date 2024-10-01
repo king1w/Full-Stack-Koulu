@@ -59,28 +59,29 @@
       <label for="over190">Over 190 m²</label>
     </div>
 
-    <div id="houses">
-    </div>
+    <div id="houses"></div>
 
     <script>
+      let houses = [];
+
       async function fetchHouses() {
         try {
           const response = await fetch("talotiedot.json");
           if (!response.ok) {
             throw new Error("Network response was not ok");
           }
-          const houses = await response.json();
+          houses = await response.json();
           return houses;
         } catch (error) {
           console.error("Error fetching the JSON file:", error);
         }
       }
-      async function renderHouses() {
-        let houses = await fetchHouses();
-        if (!houses) return;
-        console.log(houses);
+
+      function renderHouses(filteredHouses = houses) {
         let housediv = document.getElementById("houses");
-        houses.forEach((house) => {
+        housediv.innerHTML = "";
+
+        filteredHouses.forEach((house) => {
           let housecontainer = document.createElement("div");
           housecontainer.className = "houseContainer";
 
@@ -113,8 +114,6 @@
         });
       }
 
-      document.addEventListener("DOMContentLoaded", renderHouses);
-
       function filterHouses() {
         const under190 = document.getElementById("under190").checked;
         const over190 = document.getElementById("over190").checked;
@@ -131,7 +130,8 @@
 
       document.addEventListener("DOMContentLoaded", async () => {
         await fetchHouses();
-        renderHouses(houses);
+        renderHouses();
+
         document
           .getElementById("under190")
           .addEventListener("change", filterHouses);
