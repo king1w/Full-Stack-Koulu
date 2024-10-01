@@ -1,22 +1,15 @@
 const user = (() => {
     const BIRTHDAY = "13.03.2002";
-
-    function getName() {
-        return "Jere Koskimäki";
-    }
-
-    function getLocation() {
-        return "Jyvaskyla";
-    }
-
+    const location = "jyväskylä";
+    const name = "Jere Koskimäki";
     return {
-        getName,
-        getLocation,
+        name,
+        location,
         BIRTHDAY
     };
 })();
-const name = user.getName();
-const location = user.getLocation();
+const name = user.name;
+const location = user.location;
 const birthday = user.BIRTHDAY;
 
 console.log(`${name} lives in ${location} and was born on ${birthday}.`);
