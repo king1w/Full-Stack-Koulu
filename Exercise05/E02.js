@@ -1,16 +1,16 @@
 const user = (() => {
   const BIRTHDAY = "13.03.2002";
   const location = "jyväskylä";
-  const name = "Jere Koskimäki";
+  const nimi = "Jere Koskimäki";
   return {
-    name,
+    nimi,
     location,
     BIRTHDAY,
   };
 })();
-const name = user.name;
+const nimi = user.nimi;
 const location = user.location;
 const birthday = user.BIRTHDAY;
 
-console.log(`${name} lives in ${location} and was born on ${birthday}.`);
+console.log(`${nimi} lives in ${location} and was born on ${birthday}.`);
  
