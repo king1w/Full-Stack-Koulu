@@ -60,11 +60,9 @@
     </div>
 
     <div id="houses">
-      <!-- Real estate listings will be rendered here -->
     </div>
 
     <script>
-      // Function to fetch JSON data using Fetch API
       async function fetchHouses() {
         try {
           const response = await fetch("talotiedot.json");
@@ -77,63 +75,44 @@
           console.error("Error fetching the JSON file:", error);
         }
       }
-
-      // Function to render the real estate listings
       async function renderHouses() {
         let houses = await fetchHouses();
         if (!houses) return;
-
-        // Check if the JSON data is loaded correctly
         console.log(houses);
-
-        // Find the empty #houses div
         let housediv = document.getElementById("houses");
-
-        // Loop through the JSON data
         houses.forEach((house) => {
-          // Create a new house container
           let housecontainer = document.createElement("div");
           housecontainer.className = "houseContainer";
 
-          // Create an image element for the house
           let image = document.createElement("img");
           image.src = house.image;
           image.className = "houseImage";
 
-          // Create a p element for the house address (header)
           let header = document.createElement("p");
           header.className = "header";
           header.innerHTML = house.address;
 
-          // Create a p element for the house price
           let price = document.createElement("p");
           price.className = "hinta";
           let numberstr = new Intl.NumberFormat("fi-FI").format(house.price);
           price.innerHTML = `hinta: ${numberstr}€`;
 
-          // Create a p element for the house size
           let size = document.createElement("p");
           size.className = "size";
           size.innerHTML = `Size: ${house.size} m²`;
 
-          // Create a p element for the house description text
           let description = document.createElement("p");
           description.className = "text";
           description.innerHTML = house.text;
-
-          // Append the created elements to the house container
           housecontainer.appendChild(image);
           housecontainer.appendChild(header);
           housecontainer.appendChild(price);
           housecontainer.appendChild(size);
           housecontainer.appendChild(description);
-
-          // Append the house container to the #houses div
           housediv.appendChild(housecontainer);
         });
       }
 
-      // Call the function to render houses after the DOM has loaded
       document.addEventListener("DOMContentLoaded", renderHouses);
 
       function filterHouses() {
@@ -153,8 +132,6 @@
       document.addEventListener("DOMContentLoaded", async () => {
         await fetchHouses();
         renderHouses(houses);
-
-        // Add event listeners to checkboxes
         document
           .getElementById("under190")
           .addEventListener("change", filterHouses);
