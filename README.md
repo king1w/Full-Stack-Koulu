@@ -13,7 +13,7 @@ Updated: 1.10.2024
 
 Exercises points:   
 Total points of exercises: 165  
-83/165 = >  33.9%
+89/165 = >  53.9%
 
 ## Exercises, total 165p
 The student keeps a record of the exercise tasks he/she has completed in this README.md file. For each exercise task, the student must evaluate by points how much of the task's requirements he/she has completed. If the main requirements of the task are met, it is enough for full points. The student can briefly comment on the scoring he/she has assessed.
@@ -31,11 +31,11 @@ Use :white_large_square: if exercise is not done
 :white_large_square: Exercise 05, 4/4p, comment  
 :white_large_square: Exercise 06, 4/4p, comment
 
-### Exercises 02, 4/26p
+### Exercises 02, 20/26p
 :white_check_mark: Exercise 01, 4/4p, comment  
 :white_large_square: Exercise 02, 4/4p, comment  
 :white_large_square: Exercise 03, 4/4p, comment  
-:white_large_square: Exercise 04, 0/4p, comment  
+:white_large_square: Exercise 04, 4/4p, comment  
 :white_large_square: Exercise 05, 4/4p, comment  
 :white_large_square: Exercise 06, 0/6p, comment
 
@@ -46,12 +46,12 @@ Use :white_large_square: if exercise is not done
 :white_large_square: Exercise 04, 6/6p, comment
 :white_large_square: Exercise 05, 0/6p, comment
 
-### Exercises 04, 6/22p
+### Exercises 04, 12/22p
 :white_large_square: Exercise 01, 6/6p, comment
 :white_large_square: Exercise 02, 6/6p, comment  
 :white_large_square: Exercise 03, 0/10p, comment
 
-### Exercises 05, 0/16p
+### Exercises 05, 16/16p
 :white_large_square: Exercise 01, 2/2p, comment  
 :white_large_square: Exercise 02, 4/4p, comment  
 :white_large_square: Exercise 03, 4/4p, comment  
@@ -61,9 +61,9 @@ Use :white_large_square: if exercise is not done
 :white_large_square: Exercise 01, 0/10p, comment  
 :white_large_square: Exercise 02, 0/5p, comment
 
-### Exercises 07, 0/20p
+### Exercises 07, 7/20p
 :white_large_square: Exercise 01, 5/5p, comment  
-:white_large_square: Exercise 02, 0/5p, comment  
+:white_large_square: Exercise 02, 2/5p, esimerkkejä ei ole montaa  
 :white_large_square: Exercise 03, 0/10p, comment
 
 ### Exercises 08, 0/25p

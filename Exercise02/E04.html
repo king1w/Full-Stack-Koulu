@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lady Gaga Concert</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background-color: #222;
+      color: #fff;
+    }
+    .concert {
+      text-align: center;
+    }
+    .message {
+      font-size: 1.5em;
+      margin: 10px 0;
+      animation: fadeIn 1s;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concert" id="concert">
+  </div>
+
+  <script>
+    const concertDiv = document.getElementById("concert");
+
+    function startConcert() {
+      addMessage("OMG - Lady Gaga start singing!");
+      
+      let fireworksInterval = setInterval(() => {
+        addMessage("NICE - fireworks!");
+      }, 5000);
+
+      setTimeout(() => {
+        clearInterval(fireworksInterval); 
+        addMessage("WOW - It was the best concert in my life...");
+      }, 15000); 
+    }
+
+    function addMessage(text) {
+      const message = document.createElement("div");
+      message.className = "message";
+      message.textContent = text;
+      concertDiv.appendChild(message);
+    }
+
+
+    window.onload = startConcert;
+  </script>
+</body>
+</html>

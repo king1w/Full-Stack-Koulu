@@ -1,5 +1,14 @@
-{
-    "name": "Jussi Jurkka",
-    "email": "jussi@jurkka.fi"
-  }
+[
+    {
+      "name": "Jussi Jurkka",
+      "email": "jussi@jurkka.fi",
+      "age": 29
+    },
+    {
+      "name": "Sue",
+      "age": 26,
+      "status": "A",
+      "groups": ["news", "sports"]
+    }
+  ]
   
