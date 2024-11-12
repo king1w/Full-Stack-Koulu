@@ -1,0 +1,2 @@
+Koodi tulostaa "pizza with ham and cheese" koska ensiksi se määrittää muuttujan jossa on parametrit p1 p2 ja rivi vitosessa parametrit on määritetty toiseen muuttujaan jonka jälkeen on
+uusi muuttuja joka yhdiustää muuttujat yhdeksi muuttujaksi ja tulostaa ne sen consoleen

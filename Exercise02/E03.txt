@@ -1,0 +1,2 @@
+Koodi tulostaa "ensiksi jokaisen "taskX to execution" jonka jälkeen se tulostaa execute muuttujan jossa on timeout funktio ja kertoo että task finished
+task3 valmistuu ensiksi koska siinä on 500 delay ja sitten toiset
