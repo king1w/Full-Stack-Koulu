@@ -27,43 +27,43 @@ Use :white_large_square: if exercise is not done
 :white_check_mark: Exercise 01, 2/2p, comment  
 :white_check_mark: Exercise 02, 2/2p, comment  
 :white_check_mark: Exercise 03, 2/2p, comment  
-:white_large_square: Exercise 04, 2/2p, comment   
-:white_large_square: Exercise 05, 4/4p, comment  
-:white_large_square: Exercise 06, 4/4p, comment
+:white_check_mark: Exercise 04, 2/2p, comment   
+:white_check_mark: Exercise 05, 4/4p, comment  
+:white_check_mark: Exercise 06, 4/4p, comment
 
 ### Exercises 02, 20/26p
 :white_check_mark: Exercise 01, 4/4p, comment  
-:white_large_square: Exercise 02, 4/4p, comment  
-:white_large_square: Exercise 03, 4/4p, comment  
-:white_large_square: Exercise 04, 4/4p, comment  
-:white_large_square: Exercise 05, 4/4p, comment  
+:white_check_mark: Exercise 02, 4/4p, comment  
+:white_check_mark: Exercise 03, 4/4p, comment  
+:white_check_mark: Exercise 04, 4/4p, comment  
+:white_check_mark: Exercise 05, 4/4p, comment  
 :white_large_square: Exercise 06, 0/6p, comment
 
 ### Exercises 03, 18/24p
-:white_large_square: Exercise 01, 4/4p, comment  
-:white_large_square: Exercise 02, 4/4p, comment  
-:white_large_square: Exercise 03, 4/4p, comment  
-:white_large_square: Exercise 04, 6/6p, comment
+:white_check_mark: Exercise 01, 4/4p, comment  
+:white_check_mark: Exercise 02, 4/4p, comment  
+:white_check_mark: Exercise 03, 4/4p, comment  
+:white_check_mark: Exercise 04, 6/6p, comment
 :white_large_square: Exercise 05, 0/6p, comment
 
 ### Exercises 04, 12/22p
-:white_large_square: Exercise 01, 6/6p, comment
-:white_large_square: Exercise 02, 6/6p, comment  
+:white_check_mark: Exercise 01, 6/6p, comment
+:white_check_mark: Exercise 02, 6/6p, comment  
 :white_large_square: Exercise 03, 0/10p, comment
 
 ### Exercises 05, 16/16p
-:white_large_square: Exercise 01, 2/2p, comment  
-:white_large_square: Exercise 02, 4/4p, comment  
-:white_large_square: Exercise 03, 4/4p, comment  
-:white_large_square: Exercise 04, 6/6p, comment
+:white_check_mark: Exercise 01, 2/2p, comment  
+:white_check_mark: Exercise 02, 4/4p, comment  
+:white_check_mark: Exercise 03, 4/4p, comment  
+:white_check_mark: Exercise 04, 6/6p, comment
 
 ### Exercises 06, 0/15p
 :white_large_square: Exercise 01, 0/10p, comment  
 :white_large_square: Exercise 02, 0/5p, comment
 
 ### Exercises 07, 7/20p
-:white_large_square: Exercise 01, 5/5p, comment  
-:white_large_square: Exercise 02, 2/5p, esimerkkejä ei ole montaa  
+:white_check_mark: Exercise 01, 5/5p, comment  
+:white_check_mark: Exercise 02, 2/5p, esimerkkejä ei ole montaa  
 :white_large_square: Exercise 03, 0/10p, comment
 
 ### Exercises 08, 0/25p
